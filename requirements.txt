@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+librosa
+soundfile
+gdown
+torch
+tensorboard
+jupyter
+ipykernel
